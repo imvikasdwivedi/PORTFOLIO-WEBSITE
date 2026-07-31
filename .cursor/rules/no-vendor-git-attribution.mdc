@@ -1,0 +1,12 @@
+---
+description: No AI vendor names in git branches, commits, or PRs
+alwaysApply: true
+---
+
+# Git and PR hygiene (no vendor attribution)
+
+- **Branches**: Never use a `cursor/` prefix or other tool-vendor branch prefixes. Use descriptive names (`update-skills-section`, `feat/...`, `fix/...`).
+- **Commits**: Message body must contain only what the user asked for. Never add `Co-authored-by`, `Made-with`, `Done with`, or similar trailers naming AI tools or `cursoragent@cursor.com`.
+- **Git commands**: Do not pass `--trailer` for attribution. If the environment re-injects a trailer after `git commit`, rewrite the commit without hooks (e.g. `git write-tree` + `git commit-tree` + `git update-ref`) or amend with a method that does not re-add trailers.
+- **Pull requests**: No vendor attribution lines in PR title or body unless the user explicitly requests them.
+- **Code and comments**: Do not add comments or metadata that credit AI tools or the IDE.
