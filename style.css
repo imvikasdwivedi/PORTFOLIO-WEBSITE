@@ -266,6 +266,10 @@ nav a{
         grid-template-columns: 1fr;
     }
 
+    .grid-container{
+        grid-template-columns: 1fr 1fr;
+    }
+
     #navigation nav {
         /* Adjust nav for smaller screens */
         justify-content: center;
@@ -274,12 +278,13 @@ nav a{
 
     .sidebar{
         display: flex;
+        flex-wrap: wrap;
         justify-content: center;
         gap: 40px;
     }
 }
 /* Coming Soon card */
-.coming-soon {
+/* .coming-soon {
     border: 2px dashed #3a3a3a;
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
 }
@@ -308,7 +313,7 @@ nav a{
     font-size: 0.7rem;
     font-weight: 500;
     vertical-align: middle;
-}
+} */
 
 #about, #skills, #education, #portfolio {
     scroll-margin-top: 70px;
